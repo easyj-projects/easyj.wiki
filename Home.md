@@ -1,1 +1,1 @@
-Welcome to the easyj wiki!
+官网：[https://easyj.icu](https://easyj.icu)
